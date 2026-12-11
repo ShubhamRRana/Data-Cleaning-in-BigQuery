@@ -398,15 +398,6 @@ Profile first, clean second. Each C targets a different class of problem, and ch
 ```
 .
 ├── README.md
-├── queries/
-│   ├── 00_profiling.sql
-│   ├── 01_completeness.sql
-│   ├── 02_consistency.sql
-│   ├── 03_correctness.sql
-│   ├── 04_conformity.sql
-│   ├── 05_coherence.sql
-│   ├── 06_contextual_relevance.sql
-│   └── 07_final_pipeline.sql
 └── data/
     └── subscriptions_raw.csv
 ```
